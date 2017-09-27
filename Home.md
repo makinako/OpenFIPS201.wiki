@@ -10,7 +10,9 @@ multiple applications by efficiently verifying the claimed identity of individua
 to Federally controlled government facilities and logical access to government information systems.
 
 While FIPS PUB 201-2 lays out the overall architecture, requirements and procedures, it is more of an umbrella specification. The detailed technical specifications are described in a number of other documents, the most important of these is [NIST SP800-73-4](http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-73-4.pdf).
-This document defines the data model, card application, security and off-card interface (middleware). This project implements the PIV Card Application portion of this document.
+This document defines the data model, card application, security and off-card interface (middleware). 
+
+This project implements the PIV Card Application portion of this document.
 
 ## What is the PIV Card Application?
 The PIV Card Application provides a number of features:
