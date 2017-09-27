@@ -1,6 +1,6 @@
 
 # OpenFIPS201 ![License](https://img.shields.io/github/license/simpeg/simpeg.svg)
-An open source implementation of the card application for the NIST Personal Identity Verification standard as specified by [FIPS PUB 201-2](http://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.201-2.pdf).
+An open source implementation of the card application for the NIST Personal Identity Verification standard as specified by [FIPS PUB 201-2](https://en.wikipedia.org/wiki/FIPS_201).
 
 ## What is FIPS PUB 201-2
 Straight from the horses mouth:
