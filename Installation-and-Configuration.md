@@ -1,5 +1,6 @@
 This section provides guidance on configuring and deploying OpenFIPS201 in your environment. It only concerns the card application itself and does not cover card issuance, user or certificate management, network security or device configuration.
 
+
 ## Applet Features
 
 The following configuration flags are available within the applet:
