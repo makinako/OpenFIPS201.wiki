@@ -31,13 +31,6 @@ The PIV Card Application provides a number of features:
 * It allows digital signatures to be generated and also participates in key establishment mechanisms (encryption)
 * It provides a means to generate asymmetric keys on-card to provide high assurance, especially where digital signatures are involved
 
-## What doesn't it do?
-This revision has a number of optional components left out:
-* There is no support for any of the Elliptic Curve cryptographic mechanisms
-* The above exclusion means that Secure Messaging or Virtual Contact Interface is also not implemented
-* Although the biometric data objects exist, there is no support for biometric On-Card Comparison
-* Derived credentials
-
 ## Getting Started
 * [[I want to use OpenFIPS201 in my environment|Installation and Configuration]]
 * [[I am a developer and want to get coding!|Development]]
