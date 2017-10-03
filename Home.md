@@ -13,7 +13,6 @@ This project aims to be a straight-forward reference implementation of the card 
 * To provide a common solution to the gaps in the PIV standard, particularly with regards to card management functions and personalisation
 * To potentially provide the basis for formal FIPS201 token certification
 
-
 ## What is FIPS PUB 201-2
 Straight from the horses mouth:
 >This Standard specifies the architecture and technical requirements for a common identification standard
@@ -21,8 +20,7 @@ for Federal employees and contractors. The overall goal is to achieve appropriat
 multiple applications by efficiently verifying the claimed identity of individuals seeking physical access
 to Federally controlled government facilities and logical access to government information systems.
 
-While FIPS PUB 201-2 lays out the overall architecture, requirements and procedures, it is more of an umbrella specification. The detailed technical specifications are described in a number of other documents, the most important of these is [NIST SP800-73-4](http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-73-4.pdf).
-This document defines the data model, card application, security and off-card interface (middleware). 
+While FIPS PUB 201-2 lays out the overall architecture, requirements and procedures, it is more of an umbrella specification. The detailed technical specifications are described in a number of other documents, the most important of these is [NIST SP800-73-4](http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-73-4.pdf), which defines the data model, card application, security and off-card interface (middleware). 
 
 This project implements the PIV Card Application portion of this document.
 
@@ -33,8 +31,15 @@ The PIV Card Application provides a number of features:
 * It allows digital signatures to be generated and also participates in key establishment mechanisms (encryption)
 * It provides a means to generate asymmetric keys on-card to provide high assurance, especially where digital signatures are involved
 
+## What doesn't it do?
+This revision has a number of optional components left out:
+* There is no support for any of the Elliptic Curve cryptographic mechanisms
+* The above exclusion means that Secure Messaging or Virtual Contact Interface is also not implemented
+* Although the biometric data objects exist, there is no support for biometric On-Card Comparison
+* Derived credentials
+
 ## Getting Started
-* [[I want to use OpenFIPS201 in my environment|Usage]]
+* [[I want to use OpenFIPS201 in my environment|Installation and Configuration]]
 * [[I am a developer and want to get coding!|Development]]
 * [[I want to learn more about Personal Identity Verification|Resources]]
 * [[I want to see a list of tasks, bugs, ideas, etc|Project]]
