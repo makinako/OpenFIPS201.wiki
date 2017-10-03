@@ -19,3 +19,7 @@ A: There are a number of reasons:
 
 ### Q: Does this support PIV-I or CIV?
 A: Most likely! It seems that PIV-I and CIV are just relaxed versions for the current PIV data object, security and access mode requirements. The flexibility built-in to OpenFIPS201 means that it should be fairly easy to create adapted versions to suit non-federal requirements.
+
+### Q: Will OpenFIPS201 be formally accredited?
+A: At this stage, the NIST accreditation definition does not distinguish between the PIV applet and the smartcard hardware/operating system that the applet resides on. This causes difficulties because although it is certainly possible to put forward OpenFIPS201 for accreditation on a particular smartcard platform, it would not be valid on any other.
+This is something that is being investigated to see what the most appropriate way forward to formally testing/auditing OpenFIPS201 to provide a high level of confidence in the implementation.
