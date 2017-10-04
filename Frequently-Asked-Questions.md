@@ -23,3 +23,8 @@ A: Most likely! It seems that PIV-I and CIV are just relaxed versions for the cu
 ### Q: Will OpenFIPS201 be formally accredited?
 A: At this stage, the NIST accreditation definition does not distinguish between the PIV applet and the smartcard hardware/operating system that the applet resides on. This causes difficulties because although it is certainly possible to put forward OpenFIPS201 for accreditation on a particular smartcard platform, it would not be valid on any other.
 This is something that is being investigated to see what the most appropriate way forward to formally testing/auditing OpenFIPS201 to provide a high level of confidence in the implementation.
+
+### Q: Can I contribute to this project?
+A: Yes! Contributions to OpenFIPS201 are welcome, with the following conditions:
+- Any submissions of source code or other intellectual property to OpenFIPS201 must be released under the MIT license
+- Changes will only be accepted if they are of sufficient quality and our team reserves the right to reject any submissions that don't meet our quality control processes. 
