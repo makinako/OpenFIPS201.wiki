@@ -33,8 +33,7 @@ The PIV Card Application provides a number of features:
 
 ## Getting Started
 * [[I want to use OpenFIPS201 in my environment|Installation and Configuration]]
-* [[I am a developer and want to get coding!|Development]]
+* [[I am a developer and want to contribute or make changes|Development]]
 * [[I want to learn more about Personal Identity Verification|Resources]]
-* [[I want to see a list of tasks, bugs, ideas, etc|Project]]
 * [[Frequently Asked Questions|FAQ]]
 
