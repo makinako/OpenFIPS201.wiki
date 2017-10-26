@@ -1,5 +1,0 @@
-* [[Home|Home]]
-* [[Installation|Installation-and-Configuration]]
-    * [[Default Script|Default-Pre-Personalisation-Script]]
-* [[Development|Development]]
-* [[Frequently Asked Questions|Frequently-Asked-Questions]]
