@@ -48,7 +48,7 @@ The following configuration flags are available within the applet:
 | FEATURE_PUK_INIT_RANDOM | Indicates that the PUK will be set to a random value at applet instantiation. If this is set to False, it will be set to a default value defined in the same Config file (DEFAULT_PUK) | True
 | FEATURE_PIN_OVER_CONTACTLESS | Permits the PIN or Global PIN to be used over contactless without the need for the VCI condition. | False
 | FEATURE_PUK_OVER_CONTACTLESS | Permits the PUK to be used over contactless without the need for the VCI condition. | False
-| FEATURE_RESTRICT_ADMIN_TO_CONTACT | If set to true, administrative commands (those that require either an authentication with the 9B key or a GP Secure Channel) will fail on the contactless interface. | True
+| FEATURE_RESTRICT_SCP_TO_CONTACT | If set to true, an authentication to GlobalPlatform will fail on the contactless interface. | True
 | FEATURE_ERROR_ON_EMPTY_DATA_OBJECT | 	If set to true, a call to GET DATA for an object that exists in the file system, but which has not been initialised with data will result in SW_FILE_NOT_FOUND. If set to false, it will return an empty data field with SW_OK. | False
 | FEATURE_DISCOVERY_OBJECT_DEFAULT | If set to true, when the discovery object is created it will automatically be populated with a default value based on the configured parameters (specifically the PIN policy element dynamic elements). | True
 
