@@ -2,7 +2,7 @@
 
 OpenFIPS201 is an open-source implementation of the [FIPS 201-2 Personal Identity Verification (PIV)](https://csrc.nist.gov/Projects/PIV) standard. In particular, it implements the on-card PIV applet.
 
-To learn more about PIV and this project, head on over to the [[Frequently Asked Questions|FAQ]].
+To learn more about PIV and this project, head on over to the [[Frequently Asked Questions|Frequently Asked Questions]].
 
 ### Getting Started
 
