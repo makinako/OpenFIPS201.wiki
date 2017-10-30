@@ -8,10 +8,13 @@ A: This project aims to be a straight-forward reference implementation of the ca
 * To serve as a commonly shared reference between departments and organisations that wish to interoperate using FIPS-201 for logical and physical access control, both within the context of government departments and the industry at large (i.e. CIV).
 * To provide a production quality implementation that can be openly reviewed by the industry in keeping with [Kerckoffs' Principle](https://en.wikipedia.org/wiki/Kerckhoffs%27s_principle).
 * To provide a common solution to the gaps in the PIV standard, particularly with regards to card management functions and personalisation
-* To potentially provide the basis for formal FIPS201 token certification
+* To potentially provide the basis for formal FIPS 201 token certification
 
-### Q: What is FIPS PUB 201-2
+### Q: What is FIPS PUB 201-2 and HSPD-12?
 A: Straight from the horses mouth:
+
+> On August 27, 2004, the President signed Homeland Security Presidential Directive 12 (HSPD-12), entitled "Policy for a Common Identification Standard for Federal Employees and Contractors." HSPD-12 required the development and implementation of a government-wide standard for secure and reliable forms of identification for Federal employees and contractors. As required by HSPD-12, the National Institute of Standards and Technology (NIST) developed Federal Information Processing Standard 201 (FIPS 201) titled "Personal Identity Verification (PIV) of Federal Employees and Contractors" in coordination with other government agencies and the private sector. Subsequently, NIST issued several special publications, in support of FIPS 201 to enable interoperable implementations.
+
 >This Standard specifies the architecture and technical requirements for a common identification standard
 for Federal employees and contractors. The overall goal is to achieve appropriate security assurance for
 multiple applications by efficiently verifying the claimed identity of individuals seeking physical access
