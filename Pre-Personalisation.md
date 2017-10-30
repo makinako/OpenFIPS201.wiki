@@ -9,7 +9,7 @@ To make integration simple, the PIV 'PUT DATA' command is used for this purpose 
 * The P1/P2 value must be set to 3F00 instead of 3FFF used by the normal PUT DATA command.
 * The data content must confirm to the basic ASN.1 structure defined below and encoded with BER-TLV.
 
-```
+```asn.1
 PIV-Admin-Schema DEFINITIONS IMPLICIT TAGS ::= 
 BEGIN
   Operation ::= ENUMERATED {
@@ -53,7 +53,7 @@ The following shows an example of the BER-TLV generated payload, which creates t
     8D 01 7F	# Mode Contactless (Set to 'always' = 127)
 ```
 
-And the PUT DATA command (ignoring SCPxx encryption and mac'ing) looks like:
+And the PUT DATA command APDU (ignoring SCPxx encryption and mac'ing) looks like:
 
     00 DB 3F 00 30 0C 8A 01 01 8B 01 07 8C 01 7F 8D 01 7F
 
@@ -71,7 +71,7 @@ The following shows an example of the same command being used to create a key (i
     8F 01 03	# Role (Set to authInternal + admin = 03)
 ```
 
-And the PUT DATA command (ignoring SCPxx encryption and mac'ing) looks like:
+And the PUT DATA command APDU (ignoring SCPxx encryption and mac'ing) looks like:
 
     00 DB 3F 00 14 30 12 8A 01 02 8B 01 9B 8C 01 7F 8D 01 00 8E 01 03 8F 01 03
 
