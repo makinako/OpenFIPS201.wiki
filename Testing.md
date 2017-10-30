@@ -38,11 +38,11 @@ PIV Test Runner requires the following:
 #### Test Preparation
 
 1. If you do not already have a compile OpenFIPS201 applet
-    * Configure the OpenFIPS201 project (See [xxx]())
+    * Configure the OpenFIPS201 project (See [Development|Development])
     * Compile the OpenFIPS201 project
 2. Load and install the OpenFIPS201 applet onto each target Javacard **with the Default Applet privilege!**
-3. Execute the [PIV Default Pre-Personalisation Script](http://) on each card
-4. Execute the [PIV Default Personalisation Script](http://) on each card
+3. Execute the [Pre-Personalisation Script|Pre-Personalisation-Script] on each card
+4. Execute the [Example Personalisation Script|Example-Personalisation-Script] on each card
 
 #### Test Execution
 
