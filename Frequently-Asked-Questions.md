@@ -57,8 +57,6 @@ This is something that is being investigated to see what the most appropriate wa
 ### Q: Can I contribute to this project?
 A: Yes! Contributions to OpenFIPS201 are welcome, whether they be in the form of code improvements, tests, security audits or even just bug/feature reports. As this project has been developed on behalf of the Commonwealth of Australia, there are two conditions applied by them:
 
-First, any contributions, submissions, suggested amendments or fixes will not be considered for adoption by the Commonwealth of Australia unless they are provided under the MIT license terms, or a similar permissive open source licence which does not place obligations or restrictions on the Commonwealth or subsequent users of the licensed material.
-
-Next, changes will only be accepted if they are of sufficient quality and our team reserves the right to reject any submissions that don't meet our quality control processes. 
-
-Finally, this project is intended for use in production and as such, changes that substantially deviate from the PIV standard may not be accepted (we want to keep the code-base clean). You are of course welcome to fork the project if you have grand ideas for a new direction!
+* Any contributions, submissions, suggested amendments or fixes will not be considered for adoption by the Commonwealth of Australia unless they are provided under the MIT license terms, or a similar permissive open source licence which does not place obligations or restrictions on the Commonwealth or subsequent users of the licensed material.
+* Changes will only be accepted if they are of sufficient quality and our team reserves the right to reject any submissions that don't meet our quality control processes. 
+* This project is intended for use in production and as such, changes that substantially deviate from the PIV standard may not be accepted (we want to keep the code-base clean). You are of course welcome to fork the project if you have grand ideas for a new direction!
