@@ -38,19 +38,19 @@ The following configuration flags are available within the applet:
 
 | **Feature** | **Description** | **Default Value** |
 | --- | --- | --- |
-| FEATURE_PIV_TEST_VECTORS | This must only be enabled for protocol debugging and analysis, as this forces the applet to use FIXED values for cryptographic nonces and will cripple security. | False
-| FEATURE_PIN_CARD_ENABLED |Indicates that the mandatory PIV Card Application PIN satisfies the PIV Access Control Rules (ACRs) for command execution and data object access. | False
-| FEATURE_PIN_GLOBAL_ENABLED | Indicates that the optional 'Global PIN' feature of PIV is enabled. | False
-| FEATURE_PIN_GLOBAL_PREFERRED | Indicates that the Global PIN is the primary PIN used to satisfy the PIV ACRs for command execution and object access. | False
-| FEATURE_PIN_GLOBAL_CHANGE | Indicates that the Global PIN may be updated by the PIV applet. | False
-| FEATURE_PIN_INIT_RANDOM | Indicates that the PIN will be set to a random value at applet instantiation. If this is set to False, it will be set to a default value defined in the same Config file (DEFAULT_PIN) | True
-| FEATURE_PUK_CHANGE | Indicates that the PUK may be updated by the PIV applet. | True
-| FEATURE_PUK_INIT_RANDOM | Indicates that the PUK will be set to a random value at applet instantiation. If this is set to False, it will be set to a default value defined in the same Config file (DEFAULT_PUK) | True
-| FEATURE_PIN_OVER_CONTACTLESS | Permits the PIN or Global PIN to be used over contactless without the need for the VCI condition. | False
-| FEATURE_PUK_OVER_CONTACTLESS | Permits the PUK to be used over contactless without the need for the VCI condition. | False
-| FEATURE_RESTRICT_SCP_TO_CONTACT | If set to true, an authentication to GlobalPlatform will fail on the contactless interface. | True
-| FEATURE_ERROR_ON_EMPTY_DATA_OBJECT | 	If set to true, a call to GET DATA for an object that exists in the file system, but which has not been initialised with data will result in SW_FILE_NOT_FOUND. If set to false, it will return an empty data field with SW_OK. | False
-| FEATURE_DISCOVERY_OBJECT_DEFAULT | If set to true, when the discovery object is created it will automatically be populated with a default value based on the configured parameters (specifically the PIN policy element dynamic elements). | True
+| PIV TEST VECTORS | This must only be enabled for protocol debugging and analysis, as this forces the applet to use FIXED values for cryptographic nonces and will cripple security. | False
+| PIN CARD ENABLED |Indicates that the mandatory PIV Card Application PIN satisfies the PIV Access Control Rules (ACRs) for command execution and data object access. | False
+| PIN GLOBAL ENABLED | Indicates that the optional 'Global PIN' feature of PIV is enabled. | False
+| PIN GLOBAL PREFERRED | Indicates that the Global PIN is the primary PIN used to satisfy the PIV ACRs for command execution and object access. | False
+| PIN GLOBAL CHANGE | Indicates that the Global PIN may be updated by the PIV applet. | False
+| PIN INIT RANDOM | Indicates that the PIN will be set to a random value at applet instantiation. If this is set to False, it will be set to a default value defined in the same Config file (DEFAULT PIN) | True
+| PUK CHANGE | Indicates that the PUK may be updated by the PIV applet. | True
+| PUK INIT RANDOM | Indicates that the PUK will be set to a random value at applet instantiation. If this is set to False, it will be set to a default value defined in the same Config file (DEFAULT PUK) | True
+| PIN OVER CONTACTLESS | Permits the PIN or Global PIN to be used over contactless without the need for the VCI condition. | False
+| PUK OVER CONTACTLESS | Permits the PUK to be used over contactless without the need for the VCI condition. | False
+| RESTRICT SCP TO CONTACT | If set to true, an authentication to GlobalPlatform will fail on the contactless interface. | True
+| ERROR ON EMPTY DATA OBJECT | 	If set to true, a call to GET DATA for an object that exists in the file system, but which has not been initialised with data will result in SW_FILE_NOT_FOUND. If set to false, it will return an empty data field with SW OK. | False
+| DISCOVERY OBJECT DEFAULT | If set to true, when the discovery object is created it will automatically be populated with a default value based on the configured parameters (specifically the PIN policy element dynamic elements). | True
 
 ### PIN configuration
 
