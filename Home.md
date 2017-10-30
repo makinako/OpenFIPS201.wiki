@@ -29,7 +29,7 @@ The requirements are:
 3) A minimum of **12-15KB** of EEPROM and **512** bytes of CLEAR_ON_RESET transient memory (RAM) (note that a full complement of PIV objects/keys can consume huge amounts of non-volatile memory).
 
 When loading the applet onto the card, the following notes apply:
-* As per [SP800-73-4](http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-73-4.pdf) specification, OpenFIPS201 must be set as the default applet for interoperability
+* As per NIST SP800-73-4, OpenFIPS201 must be set as the default applet for interoperability
 * If the GLOBAL PIN functionality is enabled, the 'CVM MANAGEMENT' attribute must also be set or Global PIN updates will fail.
 * If OpenFIPS201 is to be managed by an entity other than the card manager, a Supplementary Security Domain should be created for the applet and separate key values should be used to that of the Issuer Security Domain values.
 
