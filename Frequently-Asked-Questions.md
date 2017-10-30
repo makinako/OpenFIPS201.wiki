@@ -17,9 +17,15 @@ for Federal employees and contractors. The overall goal is to achieve appropriat
 multiple applications by efficiently verifying the claimed identity of individuals seeking physical access
 to Federally controlled government facilities and logical access to government information systems.
 
-While FIPS PUB 201-2 lays out the overall architecture, requirements and procedures, it is more of an umbrella specification. The detailed technical specifications are described in a number of other documents, the most important of these is [NIST SP800-73-4](http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-73-4.pdf), which defines the data model, card application, security and off-card interface (middleware). 
+While FIPS PUB 201-2 lays out the overall architecture, requirements and procedures, it is more of an umbrella specification. The detailed technical specifications are described in a number of other documents, the most important of these is *NIST SP800-73-4*, which defines the data model, card application, security and off-card interface (middleware). This project implements the PIV Card Application portion of this document.
 
-This project implements the PIV Card Application portion of this document.
+The following pages contain links to the standards behind FIPS201-2 and PIV:
+
+* [NIST.FIPS.201-2 - Personal Identity Verification (PIV) of Federal Employees and Contractors](http://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.201-2.pdf) 
+* [NIST.SP.800-73-4 - Interfaces for Personal Identity Verification](http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-73-4.pdf)
+* [NIST.SP.800-78-4 - Cryptographic Algorithms and Key Sizes for Personal Identity Verification](http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-78-4.pdf)
+* [NIST.SP.800-96 - PIV Card to Reader Interoperability Guidelines](http://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-96.pdf)
+
 
 ### Q: What is the PIV Card Application?
 A: The PIV Card Application provides a number of features:
@@ -36,7 +42,7 @@ A: This revision has a number of optional components left out:
 * Derived credentials
 
 ### Q: When will VCI and/or Secure Messaging be implemented?
-A: It is planned, however anyone who wants to contribute support for this earlier would be welcome! 
+A: This is still in discussion, however anyone who wants to contribute support for this earlier, please get in contact!
 
 ### Q: Why did you choose Javacard 2.2.2 instead of 3.x?
 A: The unfortunate fact is that many smartcards out there are *still* running 2.2.2! There are some really good reasons to go for Javacard 3, but we decided that compatibility with the broad base of Javacard's out there was the more important goal. This could certainly be subject to change.
