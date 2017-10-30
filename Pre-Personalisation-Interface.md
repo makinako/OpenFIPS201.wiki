@@ -187,7 +187,7 @@ The script below configures the filesystem to conform to the NIST PIV default va
 # ADD KEY - 9A - PIV Authentication Key (RSA2048)
 00DB3F001430128A01028B019A8C01018D01018E01078F0104
 
-# ADD KEY - 9B - Application Administration Key(TDEA3KEY)
+# ADD KEY - 9B - Application Administration Key (TDEA3KEY)
 00DB3F001430128A01028B019B8C017F8D01008E01038F0103
 
 # ADD KEY - 9B - Application Administration Key (AES128)
@@ -208,7 +208,7 @@ The script below configures the filesystem to conform to the NIST PIV default va
 # ADD KEY - 9E - Card Authentication Key (RSA2048)
 00DB3F001430128A01028B019E8C017F8D017F8E01078F0104
 
-# ADD KEY - 9E - Card Authentication Key(TDEA3KEY)
+# ADD KEY - 9E - Card Authentication Key (TDEA3KEY)
 00DB3F001430128A01028B019E8C017F8D017F8E01038F0104
 
 # ADD KEY - 9E - Card Authentication Key (AES128)
