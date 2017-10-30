@@ -1,3 +1,82 @@
+## Pre-Personalisation Interface
+
+### Overview
+
+To maintain a high level of flexibility, OpenFIPS201 deliberately does not define any data objects or key references. Instead, it provides a simple pre-personalisation interface where these can be defined by the card/application management system.
+
+To make integration simple, the PIV 'PUT DATA' command is used for this purpose with the following changes:
+* The command will only work under a Secure Channel Protocol session with the CEnc and CMac options set
+* The P1/P2 value must be set to 3F00 instead of 3FFF used by the normal PUT DATA command.
+* The data content must confirm to the basic ASN.1 structure defined below and encoded with BER-TLV.
+
+```
+PIV-Admin-Schema DEFINITIONS IMPLICIT TAGS ::= 
+BEGIN
+  Operation ::= ENUMERATED {
+	undefine	(0),
+	dataObject	(1),
+	key		(2)
+  }
+  KeyRole ::= ENUMERATED {
+	undefined	(0),
+	admin		(1),
+	authInternal	(2),
+	authExternal	(4)
+  }
+  AccessMode ::= ENUMERATED {
+	never		(0),
+	pin		(1),
+	pinAlways	(2),
+	scp		(16),
+	always		(127)
+  }
+
+  Command ::= SEQUENCE {
+	operation	[10] Operation,
+	id		[11] INTEGER (0..255),
+	modeContact	[12] AccessMode,
+	modeContactless	[13] AccessMode,
+	keyMechanism	[14] INTEGER (0..127) OPTIONAL,
+	keyRole		[15] KeyRole OPTIONAL
+  }
+END
+```
+
+### Example Command - Create Data Object
+The following shows an example of the BER-TLV generated payload, which creates the CARD CAPABILITY CONTAINER data object (Tag 5FC107):
+
+```
+30 0C		# ASN.1 Sequence and Length
+    8A 01 01	# Operation (Set to 'dataObject' = 01h)
+    8B 01 07	# Identifier (The common 5FC1 values are ignored)
+    8C 01 7F	# Mode Contact (Set to 'always' = 127)
+    8D 01 7F	# Mode Contactless (Set to 'always' = 127)
+```
+
+And the PUT DATA command (ignoring SCPxx encryption and mac'ing) looks like:
+
+    00 DB 3F 00 30 0C 8A 01 01 8B 01 07 8C 01 7F 8D 01 7F
+
+### Example Command - Create Key
+
+The following shows an example of the same command being used to create a key (in this case, the 9B administrative key):
+
+```
+30 12		# ASN.1 Sequence and Length
+    8A 01 02	# Operation (Set to 'key' = 02h)
+    8B 01 9B	# Identifier
+    8C 01 7F	# Mode Contact (Set to 'always' = 127)
+    8D 01 00	# Mode Contactless (Set to 'never' = 0)
+    8E 01 03	# Mechanism (Set to TDEA 3KEY = 3)
+    8F 01 03	# Role (Set to authInternal + admin = 03)
+```
+
+And the PUT DATA command (ignoring SCPxx encryption and mac'ing) looks like:
+
+    00 DB 3F 00 14 30 12 8A 01 02 8B 01 9B 8C 01 7F 8D 01 00 8E 01 03 8F 01 03
+
+## Default Pre-Personalisation Script
+
 The script below configures the filesystem to conform to the NIST PIV default values. For more information about the format of these commands, see [[Installation and Configuration|Installation-and-Configuration]].
 
 *NOTE: To execute the script below, you must be authenticated to a GlobalPlatform Secure Channel (SCPxx) session with encryption and data integrity (CENC+CMAC) enabled, or OpenFIPS201 will reject the commands.*
