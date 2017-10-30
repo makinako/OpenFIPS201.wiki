@@ -10,7 +10,7 @@ To make integration simple, the PIV 'PUT DATA' command is used for this purpose 
 * The data content must confirm to the basic ASN.1 structure defined below and encoded with BER-TLV.
 
 ```asn.1
-PIV-Admin-Schema DEFINITIONS IMPLICIT TAGS ::= 
+OpenFIPS201-PUT-DATA-Schema DEFINITIONS IMPLICIT TAGS ::= 
 BEGIN
   Operation ::= ENUMERATED {
 	undefine	(0),
