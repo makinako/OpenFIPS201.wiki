@@ -70,69 +70,20 @@ Once compiled, the applet must be loaded onto the card. The following notes appl
 * If the GLOBAL PIN functionality is enabled, the 'CVM MANAGEMENT' attribute must also be set
 * If OpenFIPS201 is to be managed by an entity other than the card manager, a Supplementary Security Domain should be created for the applet and separate key values should be used to that of the Issuer Security Domain values.
 
-### Pre-Personalisation (File System)
+### Pre Personalisation (Data Objects and Keys)
 
 To maintain a high level of flexibility, OpenFIPS201 deliberately does not define any data objects or key references. Instead, it provides a simple pre-personalisation interface where these can be defined by the card/application management system.
 
-To make integration simple, the PIV 'PUT DATA' command is used for this purpose with the following changes:
-* The command will only work under a Secure Channel Protocol session with the CEnc and CMac options set
-* The P1/P2 value must be set to 3F00 instead of 3FFF used by the normal PUT DATA command.
-* The data content must confirm to a basic ASN.1 structure defined below (see !! TODO: REF !!).
+Click [[here|Pre Personalisation]] to see how to define the file system and key listing in your OpenFIPS201 applet. Also, a pre-defined script that complies with NIST SP800-73-4 is defined [[here|Pre-Personalisation#default-pre-personalisation-script]].
 
-```
+### Personalisation (Key Values)
 
-PIV-Admin-Schema DEFINITIONS IMPLICIT TAGS ::= 
-BEGIN
-  Operation ::= ENUMERATED {
-	undefine	(0),
-	dataObject	(1),
-	key		(2)
-  }
-  KeyRole ::= ENUMERATED {
-	undefined	(0),
-	admin		(1),
-	authInternal	(2),
-	authExternal	(4)
-  }
-  AccessMode ::= ENUMERATED {
-	never		(0),
-	pin		(1),
-	pinAlways	(2),
-	scp		(16),
-	always		(127)
-  }
+Although the PIV standard defines commands to write data objects 
+  does not define any administrative mechanism to inject key values manually. This is always necessary for symmetric keys (such as 9B and optionally 9E), but only required for asymmetric keys (9A, 9C, 9D, 9E and retired keys) if they have been generated off-card (i.e. inside a HSM).
 
-  Command ::= SEQUENCE {
-	operation	[10] Operation,
-	id		[11] INTEGER (0..255),
-	modeContact	[12] AccessMode,
-	modeContactless	[13] AccessMode,
-	keyMechanism	[14] INTEGER (0..127) OPTIONAL,
-	keyRole		[15] KeyRole OPTIONAL
-  }
-END
-```
+OpenFIPS201 supports key injection to address this need, as well as to configure default PIN/PUK values.
 
-The following shows an example, which generates the CARD CAPABILITY CONTAINER object (Tag 5FC107) in BER-TLV:
-
-```
-30 0C		# ASN.1 Sequence and Length
-    8A 01 01	# Operation (Set to 'dataObject' = 01h)
-    8B 01 07	# Identifier (The common 5FC1 values are ignored)
-    8C 01 7F	# Mode Contact (Set to 'always' = 127)
-    8D 01 7F	# Mode Contactless (Set to 'always' = 127)
-```
-
-And the PUT DATA command (without SCP encryption and mac'ing) looks like:
-
-    00 DB 3F 00 30 0C 8A 01 01 8B 01 07 8C 01 7F 8D 01 7F 
-
-### Pre-Personalisation (Key Values)
-
-OpenFIPS201 supports the following administrative commands in addition to those specified by PIV:
-* Injection of symmetric keys
-* Injection of asymmetric key pairs
-* Settings default card PIN and card PUK values
+Click [[here|Personalisation]] to see how to define the file system and key listing in your OpenFIPS201 applet. Also, a pre-defined script that complies with NIST SP800-73-4 is defined [[here|Pre-Personalisation#default-pre-personalisation-script]].
 
 To make integration simple, the PIV 'CHANGE REFERENCE DATA' command is used for this purpose with the following changes:
 * The command will only work under a Secure Channel Protocol session with the CEnc and CMac options set
