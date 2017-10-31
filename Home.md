@@ -30,6 +30,6 @@ To learn more about PIV and this project, head on over to the [[Frequently Asked
     * OpenSC PIV - <https://github.com/OpenSC/OpenSC/wiki/US-PIV>
     * Charismathics CSSI <https://www.charismathics.com/cssi-smartcard-middleware> (Commercial)
 
-## Questions
+### Get in touch!
 
-If you would like to get in touch, contact us at piv@makina.com.au. In particular, if you're planning on using OpenFIPS201 in your card scheme, please drop us a quick email so we can see how it's being used!
+If you would like to contact us, send an email to piv@makina.com.au. In particular, if you're planning on using OpenFIPS201 in your card scheme, please drop us a quick email so we can see how it's being used!
