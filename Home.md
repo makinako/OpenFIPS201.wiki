@@ -20,9 +20,9 @@ To learn more about PIV and this project, head on over to the [[Frequently Asked
     * GPShell - <https://sourceforge.net/p/globalplatform/wiki/GPShell>
     * Javacos PyAPDUTool - <http://www.javacos.com/developmentkit.php>
 
-4. Build the PIV filesystem and key table ([[Pre Personalisation]])
+4. Build the PIV filesystem and key table (see [[Pre Personalisation]])
 
-5. Inject any initial key or PIN values ([[Key Injection]])
+5. Inject any initial key or PIN values (see [[Key Injection]])
 
 6. Finally, personalise and use OpenFIPS201 using your favourite PIV Middleware / Application. Want options?
 
