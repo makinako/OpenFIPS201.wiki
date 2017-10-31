@@ -68,3 +68,9 @@ The OpenFIPS201 source contains a file ***Config.java***, which drives the advan
 ### Developer Documentation
 
 The most useful documentation is the NIST SP800-73-4 specification and its supporting documents. Aside from this, there is a quite a lot of intrinsic documentation in the code and the generated Javadoc output is also quite useful.
+
+### Testing
+
+There is currently unit tests developed for in-house use and these have not yet been released, however OpenFIPS201 has been tested against the NIST PIV Test Runner tool, which is used in the accreditation process.
+
+To see how to set this up in your environment, go to [[Testing]].
