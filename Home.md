@@ -22,7 +22,7 @@ To learn more about PIV and this project, head on over to the [[Frequently Asked
 
 4. Build the PIV filesystem and key table ([[Pre Personalisation]])
 
-5. Inject any initial key or PIN values ([[Administrative Personalisation]])
+5. Inject any initial key or PIN values ([[Key Injection]])
 
 6. Finally, personalise and use OpenFIPS201 using your favourite PIV Middleware / Application. Want options?
 
