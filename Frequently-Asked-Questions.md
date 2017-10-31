@@ -1,7 +1,5 @@
 ### Q: Why does OpenFIPS201 exist?
-A: This project has been commissioned and funded by the Australian Department of Defence, to provide an open source implementation of the on-card application for the NIST Personal Identity Verification (PIV) standard specified by [FIPS PUB 201-2](https://en.wikipedia.org/wiki/FIPS_201) and [SP800-73-4](http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-73-4.pdf). 
-
-OpenFIPS201 aims to be a straight-forward reference implementation of the card application:
+A: OpenFIPS201 aims to be a straight-forward reference implementation of the card application:
 * To serve as a commonly shared reference between departments and organisations that wish to interoperate using FIPS-201 for logical and physical access control, both within the context of government departments and the industry at large (i.e. CIV).
 * To provide a production quality implementation that can be openly reviewed by the industry in keeping with [Kerckoffs' Principle](https://en.wikipedia.org/wiki/Kerckhoffs%27s_principle).
 * To provide a common solution to the gaps in the PIV standard, particularly with regards to card management functions and personalisation
