@@ -65,3 +65,6 @@ The OpenFIPS201 source contains a file ***Config.java***, which drives the advan
 | PIN LENGTH MIN | The minimum length of the PIN value (SP800-73-4 default is '6' - NOTE: Changing this value from its default will break PIV compliance).<br><b>SP800-73-4 Requirement: Must be set to 6</b> | 6
 | PIN LENGTH MAX | The maximum length of the PIN value (SP800-73-4 default is '8' - NOTE: Changing this value from its default will break PIV compliance).<br><b>SP800-73-4 Requirement: Must be set to 8</b> | 8 
 
+### Developer Documentation
+
+The most useful documentation is the NIST SP800-73-4 specification and its supporting documents. Aside from this, there is a quite a lot of intrinsic documentation in the code and the generated Javadoc output is also quite useful.
