@@ -18,7 +18,7 @@ To simplify the build process, the following third-party tools are already inclu
 * ant-javacard (Martin Paljak, <https://github.com/martinpaljak/ant-javacard>)
 * Javacard SDK 2.2.2 (Oracle, <http://www.oracle.com/technetwork/java/embedded/javacard/overview/index.html>)
 
-In addition, the Oracle Java SE JDK and JRE must be installed (Installing JDK v9 is not recommended). (<http://www.oracle.com/technetwork/java/javase/downloads/index.html>)
+In addition, the Oracle Java SE JDK and JRE must be installed (JDK v9 is not recommended). (<http://www.oracle.com/technetwork/java/javase/downloads/index.html>)
 
 
 
