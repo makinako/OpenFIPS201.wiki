@@ -1,13 +1,18 @@
-## Pre Personalisation Interface
+To maintain a high level of flexibility, OpenFIPS201 deliberately does not define any data objects or key references. Instead, it provides a simple pre-personalisation command so these can be defined by your card/application management system.
 
-### Overview
+Of course if you want your applet to be PIV-compliant, you must have a pre-defined set of data objects and keys from NIST SP800-73-4, so a script has been provided below that defines all mandatory and optional PIV objects. 
 
-To maintain a high level of flexibility, OpenFIPS201 deliberately does not define any data objects or key references. Instead, it provides a simple pre-personalisation interface where these can be defined by the card/application management system.
+If this is all you need, [[click here to go to the script|Pre-Personalisation#default-pre-personalisation-script]].
 
-To make integration simple, the PIV 'PUT DATA' command is used for this purpose with the following changes:
-* The command will only work under a Secure Channel Protocol session with the CEnc and CMac options set
+## Pre-Personalisation Command
+
+To make integration simple, the PIV 'PUT DATA' APDU is used for pre-personalisation, with the following changes:
+
+* The command will only work under a Secure Channel Protocol session with the CENC and CMAC options set
 * The P1/P2 value must be set to 3F00 instead of 3FFF used by the normal PUT DATA command.
 * The data content must confirm to the basic ASN.1 structure defined below and encoded with BER-TLV.
+
+### ASN.1 Format
 
 ```asn.1
 OpenFIPS201-PUT-DATA-Schema DEFINITIONS IMPLICIT TAGS ::= 
@@ -77,9 +82,9 @@ And the PUT DATA command APDU (ignoring SCPxx encryption and mac'ing) looks like
 
 ## Default Pre-Personalisation Script
 
-The script below configures the filesystem to conform to the NIST PIV default values. For more information about the format of these commands, see [[Installation and Configuration|Installation-and-Configuration]].
+The script below configures the filesystem to conform to the NIST PIV default filesystem. 
 
-*NOTE: To execute the script below, you must be authenticated to a GlobalPlatform Secure Channel (SCPxx) session with encryption and data integrity (CENC+CMAC) enabled, or OpenFIPS201 will reject the commands.*
+*NOTE: To execute the script below, convert it to your favourite script format. Remember, you must be authenticated to a GlobalPlatform Secure Channel (SCPxx) session with encryption and data integrity (CENC+CMAC) enabled, or OpenFIPS201 will reject the commands.*
 
 ```
 # ADD DATA OBJECT - 5FC107 - Card Capability Container
