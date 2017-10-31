@@ -10,7 +10,7 @@ To learn more about PIV and this project, head on over to the [[Frequently Asked
 
 2. Next, grab yourself a hot cap of OpenFIPS201:
 
-    * For those that just want to use the default (standard) setup, just [downloaded the latest release from here](https://github.com/makinako/OpenFIPS201/releases).
+    * For those that just want to use the default (standard) setup, just [download the latest release from here](https://github.com/makinako/OpenFIPS201/releases).
     * If you want to change the more advanced options, you'll need to [[build the applet from source code|Development]].
     * Once you have downloaded or built your a CAP file, you are now ready to install.
 
@@ -20,9 +20,9 @@ To learn more about PIV and this project, head on over to the [[Frequently Asked
     * GPShell - <https://sourceforge.net/p/globalplatform/wiki/GPShell>
     * Javacos PyAPDUTool - <http://www.javacos.com/developmentkit.php>
 
-4. Build the PIV filesystem and Key table ([[Pre Personalisation]])
+4. Build the PIV filesystem and key table ([[Pre Personalisation]])
 
-5. Inject any initial Key or PIN values ([[Administrative Personalisation]])
+5. Inject any initial key or PIN values ([[Administrative Personalisation]])
 
 6. Finally, personalise and use OpenFIPS201 using your favourite PIV Middleware / Application. Want options?
 
