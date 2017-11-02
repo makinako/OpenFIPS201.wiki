@@ -78,7 +78,7 @@ The following shows an example of the same command being used to create a key (i
 
 And the PUT DATA command APDU (ignoring SCPxx encryption and mac'ing) looks like:
 
-    00 DB 3F 00 14 30 12 8A 01 02 8B 01 9B 8C 01 7F 8D 01 00 8E 01 03 8F 01 03
+    00DB3F001430128A01028B019B8C017F8D01008E01038F0103
 
 ## Default Pre-Personalisation Script
 
