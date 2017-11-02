@@ -2,7 +2,7 @@
 
 This project has been commissioned and funded by the Australian Department of Defence, to provide an open source implementation of the on-card application for the NIST Personal Identity Verification (PIV) standard specified by [FIPS PUB 201-2](http://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.201-2.pdf) and [SP800-73-4](http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-73-4.pdf). 
 
-To learn more about PIV and this project, head on over to the [[Frequently Asked Questions|Frequently Asked Questions]] section.
+To learn more about PIV and this project, see [[Frequently Asked Questions|Frequently Asked Questions]] section.
 
 ### Getting Started
 
