@@ -60,7 +60,7 @@ The following shows an example of the BER-TLV generated payload, which creates t
 
 And the PUT DATA command APDU (ignoring SCPxx encryption and mac'ing) looks like:
 
-    00 DB 3F 00 30 0C 8A 01 01 8B 01 07 8C 01 7F 8D 01 7F
+    00DB3F00300C8A01018B01078C017F8D017F
 
 ### Example Command - Create Key
 
