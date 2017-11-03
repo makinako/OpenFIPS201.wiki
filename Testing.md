@@ -28,8 +28,8 @@ PIV Test Runner requires the following:
 
 1. Download and install the PIV Test Runner (from the above link) to a writable folder
 2. Execute startTestRunner_SP800_73_4.bat in the install directory
-3. Open the OPENFIPS201.xml configuration file (get it from [here]())
-4. Customise the following configuration settings
+3. Open the [OPENFIPS201.xml configuration file](https://github.com/makinako/OpenFIPS201/blob/master/tools/piv_test_runner/config/OpenFIPS201.xml)
+4. Customise the following configuration settings to your test readers
 
 	- Configuration / Connectivity / Contact Reader Name
 	- Configuration / Connectivity / Contactless Reader Name
