@@ -9,7 +9,7 @@ OpenFIPS201 has been tested using this software, excluding tests that fall into 
 
 The document and software links can be found here:
 * [PIV Card Application and Middleware Interface Test Guidelines (SP 800-73-4 Compliance)](http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-85A-4.pdf)
-* [NIST PIV Test Runner](https://csrc.nist.gov/Projects/PIV/Download)
+* [NIST PIV Test Runner](https://csrc.nist.gov/Projects/PIV/Download) (Requires a password, which can be obtained from NIST with instructions provided on their web site)
 
 #### Installation Requirements
 
