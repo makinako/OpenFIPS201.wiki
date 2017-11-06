@@ -84,3 +84,6 @@ There is currently one identified test failure in OpenFIPS201:
     >If the currently selected application is the PIV Card Application when the SELECT command is given and the AID in the data field of the SELECT command is either the AID of the PIV Card Application or the right-truncated version thereof, then the PIV Card Application shall continue to be the currently selected card application and the setting of all security status indicators in the PIV Card Application shall be unchanged.
 
     At present, there doesn't seem to be an obvious way to achieve this in v2.2.2 of the JCRE without some sort of native/proprietary extension, as an identical sequence of events is fired if an applet is reselected, or deselected then selected again. This is being reviewed but at present this requirement isn't met.
+
+    A more detailed analysis of this issue has been documented internally, but may be distributed if needed. To request this information, contact us on piv@makina.com.au.
+    
