@@ -10,7 +10,7 @@ To make integration simple, the PIV 'PUT DATA' APDU is used for pre-personalisat
 
 * The command will only work under a Secure Channel Protocol session with the CENC and CMAC options set
 * The P1/P2 value must be set to 3F00 instead of 3FFF used by the normal PUT DATA command.
-* The data content must confirm to the basic ASN.1 structure defined below and encoded with BER-TLV.
+* The data content must conform to the basic ASN.1 structure defined below and encoded with BER-TLV.
 
 ### ASN.1 Format
 
