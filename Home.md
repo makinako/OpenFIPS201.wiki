@@ -24,7 +24,7 @@ To learn more about PIV and this project, see [[Frequently Asked Questions|Frequ
 
 5. Inject any initial key or PIN values (see [[Security Personalisation]])
 
-6. Finally, personalise and use OpenFIPS201 using your favourite PIV Middleware / Application. Want options?
+6. Finally, personalise your new PIV instance. This can be performed using your favourite PIV Middleware / Application, or OpenFIPS201 supports personalisation over a GP Secure Channel. We strongly recommend the latter for any new rollouts as this provides message encryption and authentication. If your infrastructure cannot support this or you are dealing with legacy administration equipment, you can still personalise using the 9B key.
 
     * Yubikey PIV Tool - <https://developers.yubico.com/yubico-piv-tool>
     * OpenSC PIV - <https://github.com/OpenSC/OpenSC/wiki/US-PIV>
