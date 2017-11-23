@@ -71,7 +71,7 @@ Note that all test numbering maps back to the NIST test documentation described 
 
 #### Test Failures
 
-There is currently two identified test failure in OpenFIPS201:
+There are currently two identified test failure in OpenFIPS201:
 
 * **GenerateAsymmetricKeyPairCommand - C.3.2.1 - Step 13 - establish secure messaging keys**
 
