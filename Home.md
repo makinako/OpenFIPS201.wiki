@@ -19,6 +19,7 @@ To learn more about PIV and this project, see [[Frequently Asked Questions|Frequ
     * Martin Paljak's GlobalPlatformPro - <https://github.com/martinpaljak/GlobalPlatformPro>
     * GPShell - <https://sourceforge.net/p/globalplatform/wiki/GPShell>
     * Javacos PyAPDUTool - <http://www.javacos.com/developmentkit.php>
+    * Most card manufacturers have their own Global Platform capable loader tools
 
 4. Build the PIV filesystem and key table (see [[Pre Personalisation]])
 
