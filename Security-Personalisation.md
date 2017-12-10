@@ -6,7 +6,7 @@ OpenFIPS201 supports key injection to address this need, as well as securely con
 ### Key Injection Command
 
 This command is the equivalent of the CHANGE REFERENCE DATA command APDU, however it is intended to
-operate on key references that are NOT listed in SP800-37-4.
+operate on key references that are NOT listed in SP800-73-4.
 
 The main differences to CHANGE REFERENCE DATA are:
 * It supports updating any key reference that is not covered by CHANGE REFERENCE DATA already
