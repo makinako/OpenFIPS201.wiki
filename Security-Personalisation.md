@@ -6,7 +6,7 @@ OpenFIPS201 supports key injection to address this need, as well as securely con
 ### Key Injection Command
 
 This command is the equivalent of the CHANGE REFERENCE DATA command APDU, however it is intended to
-operate on key references that are NOT listed in SP800-37-4.
+operate on key references that are NOT listed in SP800-73-4.
 
 The main differences to CHANGE REFERENCE DATA are:
 * It supports updating any key reference that is not covered by CHANGE REFERENCE DATA already
@@ -165,6 +165,6 @@ The script below injects PIN and KEY values to their OpenFIPS201 test values.
 # CHANGE REFERENCE DATA - Key = 9E, Mechanism = 07 (RSA PUBLIC EXPONENT) 
 0024079E0730058203010001
 
-# CHANGE REFERENCE DATA - Key = 9E, Mechanism = 00 (TDEA3KEY)
-0024009E1C302080189E09E19E29E39E49E59E69E79E89E99EA9EB9EC9ED9EE9EF
+# CHANGE REFERENCE DATA - Key = 9E, Mechanism = 03 (TDEA192)
+0024039E1C302080189E09E19E29E39E49E59E69E79E89E99EA9EB9EC9ED9EE9EF
 ```

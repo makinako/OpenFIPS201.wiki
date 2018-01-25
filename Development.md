@@ -29,7 +29,7 @@ From the root repository folder:
 1. Go to the build folder
 2. Edit the **build.cmd** and set the 'JDK' environment variable to the version you have installed.
 2. Optionally, edit the **build.xml** ant configuration file, overriding any default build properties at the top (this is where you can change the target Javacard or GlobalPlatform version in particular).
-3. Type **build.cmd**, which will build the CAP file to the *./bin* folder and the intrinsic documentation to the *./doc* folder.
+3. Run **build.cmd**, which will build the CAP file to the *./bin* folder and the intrinsic documentation to the *./doc* folder.
 
 
 ### Applet Configuration

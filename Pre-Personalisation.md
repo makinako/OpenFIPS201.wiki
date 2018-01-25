@@ -10,7 +10,7 @@ To make integration simple, the PIV 'PUT DATA' APDU is used for pre-personalisat
 
 * The command will only work under a Secure Channel Protocol session with the CENC and CMAC options set
 * The P1/P2 value must be set to 3F00 instead of 3FFF used by the normal PUT DATA command.
-* The data content must confirm to the basic ASN.1 structure defined below and encoded with BER-TLV.
+* The data content must conform to the basic ASN.1 structure defined below and encoded with BER-TLV.
 
 ### ASN.1 Format
 
@@ -93,7 +93,7 @@ The script below configures the filesystem to conform to the NIST PIV default fi
 # ADD DATA OBJECT - 5FC102 - Card Holder Unique IDentifier (CHUID)
 00DB3F000E300C8A01018B01028C017F8D017F
 
-# ADD DATA OBJECT - 5FC105 - X509 Certificate for PIVAuthentication
+# ADD DATA OBJECT - 5FC105 - X509 Certificate for PIV Authentication 
 00DB3F000E300C8A01018B01058C017F8D0100
 
 # ADD DATA OBJECT - 5FC103 - Cardholder Fingerprints
@@ -111,7 +111,7 @@ The script below configures the filesystem to conform to the NIST PIV default fi
 # ADD DATA OBJECT - 5FC10A - X509 Certificate for Digital Signature
 00DB3F000E300C8A01018B010A8C017F8D0100
 
-# ADD DATA OBJECT - 5FC10B - X509 Certificate for KeyManagement
+# ADD DATA OBJECT - 5FC10B - X509 Certificate for Key Management
 00DB3F000E300C8A01018B010B8C017F8D0100
 
 # ADD DATA OBJECT - 5FC109 - Printed Information

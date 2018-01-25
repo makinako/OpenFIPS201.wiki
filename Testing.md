@@ -9,7 +9,7 @@ OpenFIPS201 has been tested using this software, excluding tests that fall into 
 
 The document and software links can be found here:
 * [PIV Card Application and Middleware Interface Test Guidelines (SP 800-73-4 Compliance)](http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-85A-4.pdf)
-* [NIST PIV Test Runner](https://csrc.nist.gov/Projects/PIV/Download)
+* [NIST PIV Test Runner](https://csrc.nist.gov/Projects/PIV/Download) (Requires a password, which can be obtained from NIST with instructions provided on their web site)
 
 #### Installation Requirements
 
@@ -71,7 +71,7 @@ Note that all test numbering maps back to the NIST test documentation described 
 
 #### Test Failures
 
-There is currently one identified test failure in OpenFIPS201:
+There are currently two identified test failure in OpenFIPS201:
 
 * **GenerateAsymmetricKeyPairCommand - C.3.2.1 - Step 13 - establish secure messaging keys**
 
@@ -84,3 +84,6 @@ There is currently one identified test failure in OpenFIPS201:
     >If the currently selected application is the PIV Card Application when the SELECT command is given and the AID in the data field of the SELECT command is either the AID of the PIV Card Application or the right-truncated version thereof, then the PIV Card Application shall continue to be the currently selected card application and the setting of all security status indicators in the PIV Card Application shall be unchanged.
 
     At present, there doesn't seem to be an obvious way to achieve this in v2.2.2 of the JCRE without some sort of native/proprietary extension, as an identical sequence of events is fired if an applet is reselected, or deselected then selected again. This is being reviewed but at present this requirement isn't met.
+
+    A more detailed analysis of this issue has been documented internally, but may be distributed if needed. To request this information, contact us on piv@makina.com.au.
+    
