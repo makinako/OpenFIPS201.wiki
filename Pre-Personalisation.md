@@ -20,19 +20,20 @@ BEGIN
   Operation ::= ENUMERATED {
 	undefine	(0),
 	dataObject	(1),
-	key		(2)
+	key			(2)
   }
   KeyRole ::= ENUMERATED {
-	undefined	(0),
-	admin		(1),
+	undefined		(0),
+	admin			(1),
 	authInternal	(2),
-	authExternal	(4)
+	authExternal	(4),
+	generateOnly	(8)
   }
   AccessMode ::= ENUMERATED {
 	never		(0),
-	pin		(1),
+	pin			(1),
 	pinAlways	(2),
-	scp		(16),
+	scp			(16),
 	always		(127)
   }
 
@@ -204,8 +205,8 @@ The script below configures the filesystem to conform to the NIST PIV default fi
 # ADD KEY - 9B - Application Administration Key (AES256)
 00DB3F001430128A01028B019B8C017F8D01008E010C8F0103
 
-# ADD KEY - 9C - Digital Signature Key (RSA2048)
-00DB3F001430128A01028B019C8C01028D01008E01078F0104
+# ADD KEY - 9C - Digital Signature Key (RSA2048) - Generate Only
+00DB3F001430128A01028B019C8C01028D01008E01078F010C
 
 # ADD KEY - 9D - Key Management Key (RSA2048)
 00DB3F001430128A01028B019D8C01018D01008E01078F0104
