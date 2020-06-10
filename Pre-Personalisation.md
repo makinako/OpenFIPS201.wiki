@@ -20,20 +20,20 @@ BEGIN
   Operation ::= ENUMERATED {
 	undefine	(0),
 	dataObject	(1),
-	key			(2)
+	key		(2)
   }
   KeyRole ::= ENUMERATED {
-	undefined		(0),
-	admin			(1),
+	undefined	(0),
+	admin		(1),
 	authInternal	(2),
 	authExternal	(4),
 	generateOnly	(8)
   }
   AccessMode ::= ENUMERATED {
 	never		(0),
-	pin			(1),
+	pin		(1),
 	pinAlways	(2),
-	scp			(16),
+	scp		(16),
 	always		(127)
   }
 
