@@ -2,7 +2,6 @@
 
 * **Simplicity and Readability** - The code is designed to be clean and as close an interpretation of the document as possible, using the document terms wherever possible.
 * **Flexibility** - The file system, access control rules and applet behaviour are all configured from a single class before compilation, allowing for strict compliance to PIV or to allow for additional data objects or security requirements (PIV-I or CIV for example).
-* **Backwards Compatibility** - The target JavaCard Runtime Environment (JCRE) is 2.2.2, allowing for compatibility with as many hardware platforms as possible.
 * **Production Quality** - The project aims to be of a quality that can be used directly in a production environment and (eventually) be submitted for certification.
 * **Low Memory Footprint** - Although the file system itself is capable of taking up enormous amounts of EEPROM, the applet itself is designed to reduce the EEPROM and RAM footprint. Data Object arrays are only allocated when first written to and the APDU buffer is used where possible for intermediate operations.
 
@@ -16,7 +15,7 @@ First, you'll need to grab the latest OpenFIPS201 master branch:
 To simplify the build process, the following third-party tools are already included in the repository under the *tools* directory:
 * Apache Ant (Apache Software Foundation, <https://ant.apache.org/>)
 * ant-javacard (Martin Paljak, <https://github.com/martinpaljak/ant-javacard>)
-* Javacard SDK 2.2.2 (Oracle, <http://www.oracle.com/technetwork/java/embedded/javacard/overview/index.html>)
+* Javacard SDK 3.0.4 (Oracle, <http://www.oracle.com/technetwork/java/embedded/javacard/overview/index.html>)
 
 In addition, the Oracle Java SE JDK and JRE must be installed (JDK v9 is not recommended). (<http://www.oracle.com/technetwork/java/javase/downloads/index.html>)
 
