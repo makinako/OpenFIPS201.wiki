@@ -12,7 +12,7 @@ To learn more about PIV and this project, see [[Frequently Asked Questions|Frequ
 
     * For those that just want to use the default (standard) setup, just [download the latest release from here](https://github.com/makinako/OpenFIPS201/releases).
     * If you want to change the more advanced options, you'll need to [[build the applet from source code|Development]].
-    * Once you have downloaded or built your a CAP file, you are now ready to install.
+    * Once you have downloaded or built your CAP file, you are now ready to install.
 
 3. Install OpenFIPS201 using your favourite applet loader. Want options?
 
