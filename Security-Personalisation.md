@@ -3,6 +3,10 @@ It does not however define any administrative mechanism to inject key values. Th
 
 OpenFIPS201 supports key injection to address this need, as well as securely configuring default PIN/PUK values.
 
+> OpenFIPS201 does not provide any capability to export any generated OR injected key values. This cannot be enabled by feature and will not be supported now or in the future.
+
+
+
 ### Key Injection Command
 
 This command is the equivalent of the CHANGE REFERENCE DATA command APDU, however it is intended to
