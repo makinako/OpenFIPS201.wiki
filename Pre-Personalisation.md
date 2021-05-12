@@ -25,8 +25,8 @@ BEGIN
   KeyRole ::= ENUMERATED {
 	undefined	(0),
 	admin		(1),
-	authInternal	(2),
-	authExternal	(4),
+	authExternal	(2),
+	authInternal	(4),
 	generateOnly	(8)
   }
   AccessMode ::= ENUMERATED {
