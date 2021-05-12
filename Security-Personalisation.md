@@ -36,7 +36,13 @@ BEGIN
 		key	[0] OCTET STRING,
 		rsaN	[1] OCTET STRING,
 		rsaE	[2] OCTET STRING,
-		rsaD	[3] OCTET STRING
+		rsaP	[3] OCTET STRING,
+		rsaQ	[4] OCTET STRING,
+		rsaDP	[5] OCTET STRING,
+		rsaDQ	[6] OCTET STRING,
+		rsaPQ	[7] OCTET STRING,
+		eccW	[8] OCTET STRING,
+		eccS	[9] OCTET STRING
 	}
   }
 END
@@ -47,6 +53,13 @@ Each `element` represents a distinct part of a key and is described as follows:
 * **rsaN** - The RSA *modulus* part of an RSA key-pair
 * **rsaE** - The RSA *public exponent* part of an RSA key-pair
 * **rsaD** - The RSA *private exponent* part of an RSA key-pair 
+* **rsaP** - The RSA *prime exponent P* part of an RSA key-pair (CRT mode only)
+* **rsaQ** - The RSA *prime exponent Q* part of an RSA key-pair (CRT mode only) 
+* **rsaDP** - The RSA *D mod P - 1* part of an RSA key-pair (CRT mode only)
+* **rsaDQ** - The RSA *D mod Q - 1* part of an RSA key-pair (CRT mode only)
+* **rsaPQ** - The RSA *Inverse Q* part of an RSA key-pair (CRT mode only)
+* **eccW** - The ECC *curve point* part of an ECC key-pair 
+* **eccS** - The RSA *secret key* part of an RSA key-pair 
 
 ### Example Command - Inject Symmetric Key
 
