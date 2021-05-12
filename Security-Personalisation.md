@@ -42,7 +42,8 @@ BEGIN
 		rsaDQ	[6] OCTET STRING,
 		rsaPQ	[7] OCTET STRING,
 		eccW	[8] OCTET STRING,
-		eccS	[9] OCTET STRING
+		eccS	[9] OCTET STRING,
+		smCVC	[10] OCTET STRING,
 	}
   }
 END
@@ -50,16 +51,17 @@ END
 
 Each `element` represents a distinct part of a key and is described as follows:
 * **key** - A single-part symmetric key value (i.e. AES, TDEA)
-* **rsaN** - The RSA *modulus* part of an RSA key-pair
-* **rsaE** - The RSA *public exponent* part of an RSA key-pair
-* **rsaD** - The RSA *private exponent* part of an RSA key-pair 
-* **rsaP** - The RSA *prime exponent P* part of an RSA key-pair (CRT mode only)
-* **rsaQ** - The RSA *prime exponent Q* part of an RSA key-pair (CRT mode only) 
-* **rsaDP** - The RSA *D mod P - 1* part of an RSA key-pair (CRT mode only)
-* **rsaDQ** - The RSA *D mod Q - 1* part of an RSA key-pair (CRT mode only)
-* **rsaPQ** - The RSA *Inverse Q* part of an RSA key-pair (CRT mode only)
-* **eccW** - The ECC *curve point* part of an ECC key-pair 
-* **eccS** - The RSA *secret key* part of an RSA key-pair 
+* **rsaN** - The *modulus* part of an RSA key-pair
+* **rsaE** - The *public exponent* part of an RSA key-pair
+* **rsaD** - The *private exponent* part of an RSA key-pair 
+* **rsaP** - The *prime exponent P* part of an RSA key-pair (CRT mode only)
+* **rsaQ** - The *prime exponent Q* part of an RSA key-pair (CRT mode only) 
+* **rsaDP** - The *D mod P - 1* part of an RSA key-pair (CRT mode only)
+* **rsaDQ** - The *D mod Q - 1* part of an RSA key-pair (CRT mode only)
+* **rsaPQ** - The *Inverse Q* part of an RSA key-pair (CRT mode only)
+* **eccW** - The *curve point* part of an ECC key-pair 
+* **eccS** - The *secret key* part of an RSA key-pair 
+* **cvc** - The *card verifiable certificate* component of a Secure Messaging key
 
 ### Example Command - Inject Symmetric Key
 
