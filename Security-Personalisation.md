@@ -33,17 +33,19 @@ OpenFIPS201-CHANGE-REFERENCE-DATA-Schema DEFINITIONS IMPLICIT TAGS ::=
 BEGIN
   Command ::= SEQUENCE {
 	element CHOICE	{
-		key	[0] OCTET STRING,
-		rsaN	[1] OCTET STRING,
-		rsaE	[2] OCTET STRING,
-		rsaP	[3] OCTET STRING,
-		rsaQ	[4] OCTET STRING,
-		rsaDP	[5] OCTET STRING,
-		rsaDQ	[6] OCTET STRING,
-		rsaPQ	[7] OCTET STRING,
-		eccW	[8] OCTET STRING,
-		eccS	[9] OCTET STRING,
-		smCVC	[10] OCTET STRING,
+		key			[0] OCTET STRING,
+		rsaN		[1] OCTET STRING,
+		rsaE		[2] OCTET STRING,
+		rsaD		[3] OCTET STRING,
+		eccW		[6] OCTET STRING,
+		eccS		[7] OCTET STRING,
+		smCVC		[8] OCTET STRING,
+		smCVCHash	[9] OCTET STRING (SIZE(8)),
+		rsaP		[10] OCTET STRING, -- RFU
+		rsaQ		[11] OCTET STRING, -- RFU
+		rsaDP		[12] OCTET STRING, -- RFU
+		rsaDQ		[13] OCTET STRING, -- RFU
+		rsaPQ		[14] OCTET STRING, -- RFU
 	}
   }
 END
@@ -54,14 +56,15 @@ Each `element` represents a distinct part of a key and is described as follows:
 * **rsaN** - The *modulus* part of an RSA key-pair
 * **rsaE** - The *public exponent* part of an RSA key-pair
 * **rsaD** - The *private exponent* part of an RSA key-pair 
-* **rsaP** - The *prime exponent P* part of an RSA key-pair (CRT mode only)
-* **rsaQ** - The *prime exponent Q* part of an RSA key-pair (CRT mode only) 
-* **rsaDP** - The *D mod P - 1* part of an RSA key-pair (CRT mode only)
-* **rsaDQ** - The *D mod Q - 1* part of an RSA key-pair (CRT mode only)
-* **rsaPQ** - The *Inverse Q* part of an RSA key-pair (CRT mode only)
+* **rsaP** - RFU - The *prime exponent P* part of an RSA key-pair (CRT mode only)
+* **rsaQ** - RFU - The *prime exponent Q* part of an RSA key-pair (CRT mode only) 
+* **rsaDP** - RFU - The *D mod P - 1* part of an RSA key-pair (CRT mode only)
+* **rsaDQ** - RFU - The *D mod Q - 1* part of an RSA key-pair (CRT mode only)
+* **rsaPQ** - RFU - The *Inverse Q* part of an RSA key-pair (CRT mode only)
 * **eccW** - The *curve point* part of an ECC key-pair 
 * **eccS** - The *secret key* part of an RSA key-pair 
-* **cvc** - The *card verifiable certificate* component of a Secure Messaging key
+* **smCVC** - The *card verifiable certificate* component of a Secure Messaging key
+* **smCVCHash** - The left-most 8 bytes of the SHA-256 of the *card verifiable certificate* component of a Secure Messaging key
 
 ### Example Command - Inject Symmetric Key
 
@@ -109,6 +112,8 @@ BB120FA2CFB13482592A181F68A1D18C81501DDD209D2017616EA3BD8A3ED37C
 APDU 2/2:
 0024079A19BC25B61263D58F44FEEBC36A336F691F6EFABC488480394C59
 ```
+
+
 
 ## Test APDU Script
 
