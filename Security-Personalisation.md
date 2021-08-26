@@ -33,7 +33,7 @@ OpenFIPS201-CHANGE-REFERENCE-DATA-Schema DEFINITIONS IMPLICIT TAGS ::=
 BEGIN
   Command ::= SEQUENCE {
 	element CHOICE	{
-		key			[0] OCTET STRING,
+		key		[0] OCTET STRING,
 		rsaN		[1] OCTET STRING,
 		rsaE		[2] OCTET STRING,
 		rsaD		[3] OCTET STRING,
@@ -45,7 +45,7 @@ BEGIN
 		rsaQ		[11] OCTET STRING, -- RFU
 		rsaDP		[12] OCTET STRING, -- RFU
 		rsaDQ		[13] OCTET STRING, -- RFU
-		rsaPQ		[14] OCTET STRING, -- RFU
+		rsaPQ		[14] OCTET STRING -- RFU
 	}
   }
 END
