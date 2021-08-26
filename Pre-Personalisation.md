@@ -41,25 +41,25 @@ BEGIN
 	never		(0),
 
 	-- PIN verification can be used to access this object
-	pin			(1),  
+	pin		(1),  
 	
 	-- PIN verification must immediately precede every access to this object
 	pinAlways	(2),
 
 	-- Biometric On-Card Comparison may be used to access this object
-    occ			(4),  
+    	occ		(4),  
 	
 	-- This object may be accessed without any verification (free access).
 	always		(127)
   }
   
   KeyRole ::= ENUMERATED {
-	undefined		(0),
+	undefined	(0),
 
-    -- This key can be used for card/host authentication
-    --   SYM: Supported for all types
-    --   RSA: Not supported (RSA authentication is just signing)
-    --   ECC: Not supported (ECC authentication is just signing)
+    	-- This key can be used for card/host authentication
+    	--   SYM: Supported for all types
+    	--   RSA: Not supported (RSA authentication is just signing)
+    	--   ECC: Not supported (ECC authentication is just signing)
 	authenticate	(1),
 	
 	-- This key can be used for key establishment schemes
@@ -72,22 +72,22 @@ BEGIN
 	--   SYM: Not supported (Could be a CMAC mechanism in the future?)
 	--   RSA: RSA Digital Signature
 	--   ECC: ECDSA
-	sign			(4),
+	sign		(4),
 
-    -- RFU
-	verify			(8),
+    	-- RFU
+	verify		(8),
 	
-    -- This key can be used for secure messaging establishment
-    --   SYM: Not supported
-    --   RSA: Not supported
-    --   ECC: Opacity ZKM (CVC and CVC hash elements must be set)
+    	-- This key can be used for secure messaging establishment
+    	--   SYM: Not supported
+    	--   RSA: Not supported
+    	--   ECC: Opacity ZKM (CVC and CVC hash elements must be set)
 	secureMessaging	(16),
 	
 	-- RFU
-	encrypt			(32),
+	encrypt		(32),
 	
 	-- RFU
-	decrypt			(64)
+	decrypt		(64)
   }
   
   KeyAttribute ::= ENUMERATED {
@@ -97,32 +97,33 @@ BEGIN
 	-- Applies To: Symmetric keys only (TDEA / AES)
 	admin			(1),
 
-    -- This symmetric key permits INTERNAL authentication (encrypting a challenge).
-    -- NOTE: Don't ever use this as it opens up oracle attacks! See SECURITY.MD
-    -- SYM: Supported
-    -- RSA: Not supported
-    -- ECC: Not supported
+    	-- This symmetric key permits INTERNAL authentication (encrypting a challenge).
+    	-- NOTE: Don't ever use this as it opens up oracle attacks! See SECURITY.MD
+    	-- SYM: Supported
+    	-- RSA: Not supported
+    	-- ECC: Not supported
 	permitInternal	(2),
 
-    -- This symmetric key permits EXTERNAL authentication (host authentication).
+    	-- This symmetric key permits EXTERNAL authentication (host authentication).
 	-- NOTE: Using this method does not provide any authentication of the card,
 	--       so it is recommended to use MUTUAL authentication only.
-    -- SYM: Supported
-    -- RSA: Not supported
-    -- ECC: Not supported
+    	--   SYM: Supported
+    	--   RSA: Not supported
+    	--   ECC: Not supported
 	permitExternal	(4),
 	
-	-- Applies To: All keys (this MUST be set for all symmetric keys)
+	-- Permits this key to be imported (as opposed to generated)
+	-- Applies To: All keys (this MUST be set for symmetric keys)
 	importable		(10)
   }
 
   Command ::= SEQUENCE {
-	operation		[10] Operation,
-	id				[11] OCTET STRING (SIZE(1..3)),
-	modeContact		[12] AccessMode,
+	operation	[10] Operation,
+	id		[11] OCTET STRING (SIZE(1..3)),
+	modeContact	[12] AccessMode,
 	modeContactless	[13] AccessMode,
 	keyMechanism	[14] INTEGER (0..127) OPTIONAL,
-	keyRole			[15] KeyRole OPTIONAL,
+	keyRole		[15] KeyRole OPTIONAL,
 	keyAttribute	[16] KeyAttribute OPTIONAL
   }
 END
