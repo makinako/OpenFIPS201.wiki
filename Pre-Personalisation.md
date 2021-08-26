@@ -91,11 +91,11 @@ BEGIN
   }
   
   KeyAttribute ::= ENUMERATED {
-	undefined		(0),
+	undefined	(0),
 	
 	-- Authentication with this cryptographic key permits PIV administrative functions
 	-- Applies To: Symmetric keys only (TDEA / AES)
-	admin			(1),
+	admin		(1),
 
     	-- This symmetric key permits INTERNAL authentication (encrypting a challenge).
     	-- NOTE: Don't ever use this as it opens up oracle attacks! See SECURITY.MD
@@ -114,7 +114,7 @@ BEGIN
 	
 	-- Permits this key to be imported (as opposed to generated)
 	-- Applies To: All keys (this MUST be set for symmetric keys)
-	importable		(10)
+	importable	(10)
   }
 
   Command ::= SEQUENCE {
