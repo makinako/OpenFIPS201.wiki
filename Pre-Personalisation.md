@@ -162,8 +162,8 @@ The following shows an example of the same command being used to create a key (i
     8C 01 7F	# Mode Contact (Set to 'always' = 127)
     8D 01 00	# Mode Contactless (Set to 'never' = 0)
     8E 01 03	# Mechanism (Set to TDEA 3KEY = 3)
-    8F 01 03	# Role (Set to 'authenticate' = 1)
-    90 01 03	# Role (Set to 'admin' + 'importable' = 11h)
+    8F 01 01	# Role (Set to 'authenticate' = 1)
+    90 01 11	# Attributes (Set to 'admin' + 'importable' = 11h)
 ```
 
 And the PUT DATA command APDU (ignoring SCPxx encryption and mac'ing) looks like:
